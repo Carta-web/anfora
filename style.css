@@ -1,6 +1,6 @@
 
 /* Layout: one calm column, large serif headline, arched window motif, product list like a menu */
-:root{--bg:#fbfcfc;--soft:#eef2f3;--fg:#17242e;--muted:#52636e;--blue:#1f4e79;--olive:#6b7345;--line:#d5dde1;
+:root{--bg:#fbfcfc;--soft:#eef2f3;--fg:#17242e;--muted:#52636e;--blue:#136f7a;--olive:#6b7345;--line:#d5dde1;
 --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f171d;--soft:#16222b;--fg:#e9eef0;--muted:#a7b6bf;--blue:#8dbbe3;--olive:#b4bd87;--line:#2b3b46;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0f171d;--soft:#16222b;--fg:#e9eef0;--muted:#a7b6bf;--blue:#8dbbe3;--olive:#b4bd87;--line:#2b3b46;color-scheme:dark}
